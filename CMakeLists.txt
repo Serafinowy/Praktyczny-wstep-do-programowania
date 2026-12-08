@@ -18,3 +18,4 @@ set(CMAKE_CXX_STANDARD_REQUIRED True)
 # W tym folderze musi znajdować się inny plik CMakeLists.txt, który konfiguruje folder 
 add_subdirectory("lista1")
 add_subdirectory("lista2")
+add_subdirectory("kartkowka")
