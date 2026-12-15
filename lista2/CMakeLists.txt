@@ -1,5 +1,6 @@
-# Dodanie pliku wykonywalnego (executable) dla każdego pliku z funkcją main,
-# w którym mam rozwiązanie zadania.
-
-# Jedna nazwa pliku (tutaj lista1zadanie1) nie może się powtarzać w całym projekcie
-add_executable(lista2zadanie1 "zadanie1.cpp")
+add_executable(lista2zad1 lista2zad1.cpp)
+add_executable(lista2zad2 lista2zad2.cpp)
+add_executable(lista2zad3 lista2zad3.cpp)
+add_executable(lista2zad4 lista2zad4.cpp)
+add_executable(lista2zad5 lista2zad5.cpp)
+add_executable(lista2zad6 lista2zad6.cpp)

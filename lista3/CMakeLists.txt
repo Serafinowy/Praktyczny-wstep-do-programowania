@@ -1,0 +1,5 @@
+add_executable(lista3zad1 lista3zad1.cpp)
+add_executable(lista3zad2 lista3zad2.cpp)
+add_executable(lista3zad4 lista3zad4.cpp)
+add_executable(lista3zad5 lista3zad5.cpp)
+add_executable(lista3zad6 lista3zad6.cpp)
